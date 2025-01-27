@@ -1,12 +1,16 @@
 # EmbedTAD
-* [Introduction](https://github.com/OluwadareLab/HiCForecast/wiki)
+* [Introduction]()
 # Installation
-* [Required Packages](https://github.com/OluwadareLab/HiCForecast/wiki/Installation)
-* [Pip](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#pip)
-* [Docker](https://github.com/OluwadareLab/HiCForecast/wiki/Installation#docker)
+## GPU
+* [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages)
+* [Pip](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#pip)
+* [Conda](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#conda)
+* [Docker](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#docker)
+## CPU
+* [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages-1)
+* [Pip](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#pip-1)
+* [Conda](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#conda-1)
+* [Docker](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#docker-1)
 # Running HiCForecast
-* [Step 1: Download Data](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-1-download-data)
-* [Step 2: Get HiCForecast](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-2-get-hicforecast)
-* [Step 3: Data Preprocessing](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-3-data-preprocessing)
-* [Step 4: Training](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-4-training)
-* [Step 5: Inference](https://github.com/OluwadareLab/HiCForecast/wiki/Running-HiCForecast#step-5-inference)
+* [Run EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#run-embedtad)
+* [Output](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#output)
