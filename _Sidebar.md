@@ -1,4 +1,4 @@
-# HiCForecast
+# EmbedTAD
 * [Introduction](https://github.com/OluwadareLab/HiCForecast/wiki)
 # Installation
 * [Required Packages](https://github.com/OluwadareLab/HiCForecast/wiki/Installation)
