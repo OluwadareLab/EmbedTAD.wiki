@@ -1,5 +1,5 @@
-## Run EmbedTAD
-### Parameters
+# Run EmbedTAD
+## Parameters
 * -i or --input: nXn matrix file (Required). 
 * -r or --resolution: resolution of the nXn matrix such as 5000 for 5Kb, 10000 for 10Kb (Required).
 * -o or --output: output file name without extension (Required).
@@ -11,7 +11,7 @@
 python3 embedtad.py --input input_matrix.txt --output output --resolution 10000 --worker GPU --normalization True
 ```
 
-### Example with our provided data:
+## Example with our provided data:
 1. Unzip example data
 ```
 cd test
@@ -33,7 +33,7 @@ cd test
 ```
 
 
-## Output
+# Output
 * <*>.bed (BED-like) file contains TAD regions as follows-
 
 | Start (bin) | Start | End (bin) | End | Count (bin) |
