@@ -1,12 +1,12 @@
 # EmbedTAD
   * [Introduction]()
 # Installation
-* GPU
+* [GPU](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#gpu) 
   * [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages)
   * [Pip](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#pip)
   * [Conda](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#conda)
   * [Docker](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#docker)
-* CPU
+* [CPU] (https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#cpu)
   * [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages-1)
   * [Pip](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#pip-1)
   * [Conda](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#conda-1)
