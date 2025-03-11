@@ -6,7 +6,7 @@
 
 ### Installation
 > * [GPU](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#gpu) 
-  > * [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages)
+  > > * [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages)
   * [Pip](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#pip)
   * [Conda](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#conda)
   * [Docker](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#docker)
