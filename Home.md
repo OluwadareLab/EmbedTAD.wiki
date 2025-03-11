@@ -2,8 +2,9 @@
 
 ![EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/blob/main/embedtad.png)
 
-### Follow the links below to get started with HiCForecast
+## Follow the links below to get started with HiCForecast
 ***
+
 ### Installation
 * [GPU](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#gpu) 
   * [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages)
@@ -18,5 +19,3 @@
 ### Running EmbedTAD
   * [Run EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#run-embedtad)
   * [Output](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#output)
-
-## [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
