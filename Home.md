@@ -1,7 +1,5 @@
 # EmbedTAD: Using Graph Embedding and Unsupervised Learning to Identify TADs from High-Resolution Hi-C Data
 
-## [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
-
 ![EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/blob/main/embedtad.png)
 
 ### Follow the links below to get started with HiCForecast
@@ -21,3 +19,4 @@
   * [Run EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#run-embedtad)
   * [Output](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#output)
 
+## [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
