@@ -1,10 +1,6 @@
-# [OluwadareLab, University of Colorado, Colorado Springs](https://uccs-bioinformatics.com/)
-
-![UCCS](https://www.uccs.edu/themes/custom/mountainlion/logo.svg)
-
----
-
-| ![ ](https://via.placeholder.com/1x30/000000/000000?text=+) **Custom Footer Text** |
-|:----------------------------------------------:|
-| **© 2025 Your Organization** - [Your Link](https://example.com) |
+<div style="background-color: black; color: white; padding: 10px; text-align: center; border-radius: 5px;">
+    <strong>Custom Footer Text</strong> | <a href="https://example.com" style="color: white;">Your Link</a>
+    <br>
+    © 2025 Your Organization
+</div>
 
