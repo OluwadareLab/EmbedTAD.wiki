@@ -1,5 +1,5 @@
 # EmbedTAD
-  * [Introduction]()
+  * [Introduction](https://github.com/OluwadareLab/EmbedTAD/wiki)
 # Installation
 * [GPU](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#gpu) 
   * [Required Packages](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#required-packages)
