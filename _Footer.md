@@ -1,5 +1,5 @@
 <div style="background-color: black; padding: 10px; text-align: center; border-radius: 6px;">
-  <a href="https://uccs-bioinformatics.com/" style="color: white; font-weight: bold; text-decoration: none;">
+  <a href="https://uccs-bioinformatics.com/" style="color: white; font-weight: bold; text-decoration: none; font-size:18px">
     OluwadareLab, University of Colorado, Colorado Springs
   </a>
   <br>
