@@ -3,5 +3,5 @@
       OluwadareLab, University of Colorado, Colorado Springs
      </a>
   <br>
-  <img src="https://www.uccs.edu/themes/custom/mountainlion/logo.svg" alt="UCCS" width="250">
+  <img src="https://www.uccs.edu/themes/custom/mountainlion/logo.svg" alt="UCCS" width="200">
 </div>
