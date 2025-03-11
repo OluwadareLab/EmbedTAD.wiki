@@ -33,7 +33,7 @@ cd test
 ```
 
 # Output
-* <*>.bed (BED-like) file contains TAD regions as follows-
+* <*>.txt (BED-like) file contains TAD regions as follows-
 
 | Start     | End       |
 |-----------|-----------|
