@@ -11,6 +11,6 @@
   * [Pip](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#pip-1)
   * [Conda](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#conda-1)
   * [Docker](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#docker-1)
-# Running HiCForecast
+# Running EmbedTAD
   * [Run EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#run-embedtad)
   * [Output](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#output)
