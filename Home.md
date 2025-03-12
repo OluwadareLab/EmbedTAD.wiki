@@ -2,7 +2,7 @@
 
 ![EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/blob/main/embedtad.png)
 
-## Follow the links below to get started with HiCForecast
+## Follow the links below to get started with EmbedTAD
 
 ### Installation
 * [GPU](https://github.com/OluwadareLab/EmbedTAD/wiki/Installation#gpu)
