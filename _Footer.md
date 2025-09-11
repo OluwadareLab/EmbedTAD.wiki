@@ -3,5 +3,5 @@
       OluwadareLab, University of North Texas
      </a>
   <br>
-  <img src="https://webassets.unt.edu/assets/branding/unt-mobile-logo.svg" alt="UNT" width="300">
+  <img src="https://webassets.unt.edu/assets/branding/unt-mobile-logo.svg" alt="UNT" width="600">
 </div>
