@@ -18,3 +18,5 @@
 ### Running EmbedTAD
   * [Run EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#run-embedtad)
   * [Output](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#output)
+
+#### Developed by [Oluwadare Lab](https://oluwadarelab.com/)
