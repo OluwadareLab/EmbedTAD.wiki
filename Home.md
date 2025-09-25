@@ -19,4 +19,4 @@
   * [Run EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#run-embedtad)
   * [Output](https://github.com/OluwadareLab/EmbedTAD/wiki/Running-EmbedTAD#output)
 
-##### Developed by <a href="https://oluwadarelab.com/" target="_blank">Oluwadare Lab</a>
+#### Developed by [Oluwadare Lab](https://oluwadarelab.com/)
