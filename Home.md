@@ -1,6 +1,6 @@
 # EmbedTAD: Using Graph Embedding and Unsupervised Learning to Identify TADs from High-Resolution Hi-C Data
 
-![EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/blob/main/embedtad.png)
+![EmbedTAD](https://github.com/OluwadareLab/EmbedTAD/blob/main/embedtad.jpg)
 
 ## Follow the links below to get started with EmbedTAD
 
